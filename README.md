@@ -1,11 +1,8 @@
-<p align="center">
-<a href="https://open.spotify.com/intl-es/track/3nQA8Wj3KmWQRKq7yu4Db3?si=50d91b9104494572"><img src="https://readme-typing-svg.herokuapp.com?font=Uncial+Antiqua&size=25&duration=3000&pause=1000&color=D08764&center=true&vCenter=true&width=650&lines=Close+the+door;And+open+up+to+me..." alt="Typing SVG" /></a>
+<div align="center">
 
-<p align="center">
-<img src="https://github.com/drapetoman1a/drapetoman1a/blob/6d1aa5361223757a5ae6423d412c54fd7dd9f16b/meeeeeee.webp" width="500" height="500" alt="image">
-  <tr>
+<a href="https://hits.sh/github.com/wemmburps/"><img alt="Hits" src="https://hits.sh/github.com/wemmburps.svg?label=%E0%BB%92%EA%92%B0%E0%BE%80%E0%BD%B2%20%20%60%E2%81%A0%20%D0%94%E2%81%A0%20%C2%B4%E2%81%A0%20%20%EA%92%B1%E0%BE%80%E0%BD%B2%E0%A9%AD&extraCount=8786&color=d6a1aa&labelColor=eed6de&logo=%E0%BD%B2%E0%BE%80%E2%99%A1"/></a>
 
-   <p align="center">         
-$${\color{#c46536}  (ゝ。∂)ﾉ　,　\color{#c87246} 16yo　,　\color{#d0956e} taken　,　\color{#d5a97e} autism 　+ 　\color{#cfcfa8} adhd　}$$
-<tr>
-      <tr></tr>
+<img src="https://github.com/wemmburps/wemmburps/blob/214db152a48889f964089da850491c08b093b16d/68_sin_titulo_20260625055143.webp" width="60%">
+
+  <div align="center">
+  ᣟ༷𝅘𝅥𝅮           <img src="https://github.com/wemmburps/wemmburps/blob/0ec57ee1c8fe31ca4d239c01f01eb3a2c3dbe41e/chase.webp" width="10%"> '  ˢ　　ˢᵖᵃᶜᵉ       𑁭    <a href="https://wemm.atabook.org"><img alt="#atabook">
